@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Admin - Spécialités</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+    <div class="flex min-h-screen">
+        <aside class="w-64 bg-blue-700 text-white p-6 shadow-xl flex flex-col justify-between">
+            <div>
+                <div class="text-2xl font-bold flex items-center justify-center gap-2 mb-8 border-b border-blue-600 pb-4">
+                    <i class="fas fa-medkit text-3xl text-white"></i>
+                    <span>MediCare Admin</span>
+                </div>
+                <nav class="space-y-2">
+                    <a href="dashboard.html" class="flex items-center p-3 rounded-lg text-blue-100 hover:bg-blue-600 transition duration-200">
+                        <i class="fas fa-home mr-3"></i>
+                        Accueil
+                    </a>
+                    <a href="medecins.html" class="flex items-center p-3 rounded-lg text-blue-100 hover:bg-blue-600 transition duration-200">
+                        <i class="fas fa-user-md mr-3"></i>
+                        Médecins
+                    </a>
+                    <a href="disponibilites.html" class="flex items-center p-3 rounded-lg text-blue-100 hover:bg-blue-600 transition duration-200">
+                        <i class="fas fa-clock mr-3"></i>
+                        Disponibilité
+                    </a>
+                    <a href="rendezvous.html" class="flex items-center p-3 rounded-lg text-blue-100 hover:bg-blue-600 transition duration-200">
+                        <i class="fas fa-calendar-check mr-3"></i>
+                        Rendez-vous
+                    </a>
+                    <a href="specialites.html" class="flex items-center p-3 rounded-lg bg-blue-800 text-white font-semibold transition duration-200">
+                        <i class="fas fa-tag mr-3"></i>
+                        Spécialité
+                    </a>
+                </nav>
+            </div>
+            <div class="flex items-center p-4 border-t border-blue-600 mt-4">
+                <img src="../assets/doc-1.png" alt="Admin Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-white">
+                <span class="ml-3 text-sm font-medium">Dr. Sofia Rahman</span>
+            </div>
+        </aside>
+
+        <main class="flex-grow p-8">
+            <header class="flex justify-between items-center pb-4 mb-6 border-b border-gray-300">
+                <h1 class="text-3xl font-semibold text-gray-800">Gestion des Spécialités</h1>
+                <div class="flex items-center space-x-4">
+                    <i class="fas fa-bell text-xl text-gray-500 hover:text-blue-600 cursor-pointer"></i>
+                    <i class="fas fa-cog text-xl text-gray-500 hover:text-blue-600 cursor-pointer"></i>
+                    <div class="relative">
+                        <input type="text" placeholder="Rechercher..." class="p-2 pl-10 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500 w-64">
+                        <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                    </div>
+                    <img src="../assets/doc-1.png" alt="Admin Avatar" class="w-9 h-9 rounded-full object-cover cursor-pointer">
+                </div>
+            </header>
+
+            <section class="bg-white p-6 rounded-xl shadow-lg mb-8">
+                <div class="flex justify-between items-center mb-6 flex-wrap gap-4">
+                    <h2 class="text-2xl font-semibold text-gray-800">Liste des Spécialités</h2>
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition duration-200 flex items-center">
+                        <i class="fas fa-plus mr-2"></i> Ajouter une Spécialité
+                    </button>
+                </div>
+
+                <div class="mb-6">
+                    <input type="text" placeholder="Rechercher par spécialité..." class="p-2 border border-gray-300 rounded-md w-full md:w-80">
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white">
+                        <thead>
+                            <tr class="bg-gray-100 text-left text-gray-600 uppercase text-sm leading-normal">
+                                <th class="py-3 px-6">Nom de la Spécialité</th>
+                                <th class="py-3 px-6">Description</th>
+                                <th class="py-3 px-6">Médecins associés</th>
+                                <th class="py-3 px-6 text-center">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-700 text-sm font-light">
+                            <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 font-medium">Cardiologie</td>
+                                <td class="py-3 px-6">Étude et traitement des maladies du cœur.</td>
+                                <td class="py-3 px-6">5</td>
+                                <td class="py-3 px-6 text-center">
+                                    <div class="flex item-center justify-center space-x-2">
+                                        <button class="w-7 h-7 bg-yellow-100 hover:bg-yellow-200 rounded-full flex items-center justify-center text-yellow-600" title="Éditer"><i class="fas fa-edit"></i></button>
+                                        <button class="w-7 h-7 bg-red-100 hover:bg-red-200 rounded-full flex items-center justify-center text-red-600" title="Supprimer"><i class="fas fa-trash-alt"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 font-medium">Pédiatrie</td>
+                                <td class="py-3 px-6">Médecine des enfants et des adolescents.</td>
+                                <td class="py-3 px-6">3</td>
+                                <td class="py-3 px-6 text-center">
+                                    <div class="flex item-center justify-center space-x-2">
+                                        <button class="w-7 h-7 bg-yellow-100 hover:bg-yellow-200 rounded-full flex items-center justify-center text-yellow-600" title="Éditer"><i class="fas fa-edit"></i></button>
+                                        <button class="w-7 h-7 bg-red-100 hover:bg-red-200 rounded-full flex items-center justify-center text-red-600" title="Supprimer"><i class="fas fa-trash-alt"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 font-medium">Dermatologie</td>
+                                <td class="py-3 px-6">Maladies de la peau, des cheveux et des ongles.</td>
+                                <td class="py-3 px-6">2</td>
+                                <td class="py-3 px-6 text-center">
+                                    <div class="flex item-center justify-center space-x-2">
+                                        <button class="w-7 h-7 bg-yellow-100 hover:bg-yellow-200 rounded-full flex items-center justify-center text-yellow-600" title="Éditer"><i class="fas fa-edit"></i></button>
+                                        <button class="w-7 h-7 bg-red-100 hover:bg-red-200 rounded-full flex items-center justify-center text-red-600" title="Supprimer"><i class="fas fa-trash-alt"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                <td class="py-3 px-6 font-medium">Neurologie</td>
+                                <td class="py-3 px-6">Affection du cerveau, de la moelle épinière et des nerfs.</td>
+                                <td class="py-3 px-6">4</td>
+                                <td class="py-3 px-6 text-center">
+                                    <div class="flex item-center justify-center space-x-2">
+                                        <button class="w-7 h-7 bg-yellow-100 hover:bg-yellow-200 rounded-full flex items-center justify-center text-yellow-600" title="Éditer"><i class="fas fa-edit"></i></button>
+                                        <button class="w-7 h-7 bg-red-100 hover:bg-red-200 rounded-full flex items-center justify-center text-red-600" title="Supprimer"><i class="fas fa-trash-alt"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="flex justify-between items-center mt-6">
+                    <button class="bg-gray-200 text-gray-700 px-4 py-2 rounded-md hover:bg-gray-300 transition duration-200">Précédent</button>
+                    <span class="text-gray-700">Page 1 sur 2</span>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">Suivant</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
